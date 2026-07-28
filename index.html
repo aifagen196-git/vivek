@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivek Katla — Network Engineer</title>
+  <meta name="description" content="Portfolio of Vivek Katla — Network Engineer specializing in enterprise routing & switching, SD-WAN, cloud connectivity and network automation." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== PROGRESS BAR ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">Vivek<span>Katla</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+      <button id="navToggle" class="icon-btn mobile-only" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-avatar">VK</div>
+    <p class="hero-hi">👋 Hello, I'm</p>
+    <h1>Vivek Katla</h1>
+    <h2><span class="static-text">I'm a </span><span id="typed" class="typed"></span></h2>
+    <p class="hero-sub">5+ years designing, implementing and supporting enterprise network infrastructure across
+      Cisco, Hewlett Packard Enterprise and Infosys — routing &amp; switching, SD-WAN, network security, and
+      cloud connectivity, with automation baked into how I operate.</p>
+    <p class="hero-location">📍 Michigan, USA · Open to Relocate</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn primary">View my work</a>
+    </div>
+    <div class="socials hero-socials">
+      <a href="mailto:Vivekkatla09@gmail.com" aria-label="Email">Email</a>
+      <a href="tel:+12487553656" aria-label="Phone">+1 (248) 755-3656</a>
+      <a href="https://www.linkedin.com/in/vivek-katla-04156b422/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT + STATS ===== -->
+  <section id="about" class="section reveal">
+    <h3 class="section-title">About Me</h3>
+    <p class="about-text">
+      I'm a Network Engineer who's spent the last five years keeping enterprise networks fast, secure and
+      available — from Cisco routing and SD-WAN branch rollouts to hybrid Azure/AWS connectivity and Microsoft 365
+      performance tuning. I like automating the repetitive parts of network operations with Python, PowerShell and
+      Ansible so the infrastructure stays reliable without babysitting.
+    </p>
+    <div class="stats">
+      <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Years Experience</span></div>
+      <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Certifications</span></div>
+      <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Enterprises</span></div>
+      <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">Countries Worked In</span></div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section reveal">
+    <h3 class="section-title">Skills</h3>
+    <div class="skill-bars">
+      <div class="skill"><div class="skill-head"><span>Routing &amp; Switching (BGP, OSPF, SD-WAN)</span><span>95%</span></div><div class="bar"><i style="--w:95%"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Network Security (ASA, Firepower, IPSec/SSL VPN)</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Monitoring &amp; Troubleshooting (DNA Center, SolarWinds, Wireshark)</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Cloud Networking (Azure, AWS VPC, ExpressRoute)</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Wireless &amp; Infrastructure (WLC, UCS, High Availability)</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Automation (Python, PowerShell, Ansible, REST APIs)</span><span>80%</span></div><div class="bar"><i style="--w:80%"></i></div></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS (filterable) ===== -->
+  <section id="projects" class="section reveal">
+    <h3 class="section-title">Projects</h3>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="infrastructure">Infrastructure</button>
+      <button class="filter" data-filter="security">Security</button>
+      <button class="filter" data-filter="automation">Automation</button>
+    </div>
+    <div class="projects">
+      <article class="card" data-cat="infrastructure">
+        <div class="card-top">🌐</div>
+        <h4>Enterprise SD-WAN Branch Connectivity Modernization</h4>
+        <p>Scalable SD-WAN architecture connecting multiple branch offices with centralized policy management,
+          intelligent traffic routing and automated failover.</p>
+        <div class="tags"><span>Cisco SD-WAN</span><span>BGP/OSPF</span><span>IPSec VPN</span><span>DNA Center</span></div>
+        <a href="#experience">Details →</a>
+      </article>
+      <article class="card" data-cat="security">
+        <div class="card-top">🔒</div>
+        <h4>Hybrid Cloud Network Security &amp; M365 Optimization</h4>
+        <p>Hybrid enterprise network integrating Azure virtual networks, on-prem infrastructure and Microsoft 365
+          through secure ExpressRoute and encrypted VPN connectivity.</p>
+        <div class="tags"><span>Azure Networking</span><span>Cisco ASA/Firepower</span><span>ExpressRoute</span></div>
+        <a href="#experience">Details →</a>
+      </article>
+      <article class="card" data-cat="infrastructure">
+        <div class="card-top">⚡</div>
+        <h4>Enterprise Network Refresh &amp; High Availability Design</h4>
+        <p>Led hardware refresh, firmware upgrades and zero-downtime migrations, backed by HSRP/VRRP and redundant
+          paths to minimize service disruption.</p>
+        <div class="tags"><span>HSRP/VRRP</span><span>EtherChannel</span><span>Zero-Downtime</span></div>
+        <a href="#experience">Details →</a>
+      </article>
+      <article class="card" data-cat="automation">
+        <div class="card-top">🤖</div>
+        <h4>Network Automation &amp; Compliance Tooling</h4>
+        <p>Automated configuration, compliance validation and health checks across enterprise infrastructure,
+          cutting manual effort and improving deployment consistency.</p>
+        <div class="tags"><span>Python</span><span>Ansible</span><span>PowerShell</span><span>REST APIs</span></div>
+        <a href="#experience">Details →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE TIMELINE ===== -->
+  <section id="experience" class="section reveal">
+    <h3 class="section-title">Experience</h3>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-date">Sep 2023 — Present</span>
+        <h4>Network Engineer</h4>
+        <p class="tl-org">Cisco, USA</p>
+        <p>Design and optimize enterprise routing/switching with BGP, OSPF and SD-WAN; configure Firepower firewalls
+          and IPSec/SSL VPNs; automate config, compliance and health checks with Python, PowerShell and Ansible.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-date">Jul 2021 — Jul 2022</span>
+        <h4>Network Support Engineer</h4>
+        <p class="tl-org">Hewlett Packard Enterprise, India</p>
+        <p>Installed and maintained Cisco routers, switches, WLCs and access points; managed VLAN segmentation and
+          gateway redundancy; supported AWS VPC connectivity and hybrid cloud routing.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-date">Jan 2020 — Jun 2021</span>
+        <h4>Network Engineer</h4>
+        <p class="tl-org">Infosys, India</p>
+        <p>Monitored enterprise network infrastructure and resolved routing/switching incidents; supported Azure
+          virtual network connectivity and site-to-site VPNs across business locations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION & CERTIFICATIONS ===== -->
+  <section id="education" class="section reveal">
+    <h3 class="section-title">Education &amp; Certifications</h3>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-date">Dec 2023</span>
+        <h4>Master's in Computer Science and Information Technology</h4>
+        <p class="tl-org">University of Michigan, Flint, USA</p>
+      </div>
+    </div>
+    <div class="tags cert-tags">
+      <span>CCNP Enterprise</span>
+      <span>Microsoft Azure Network Engineer Associate (AZ-700)</span>
+      <span>CompTIA Network+</span>
+      <span>ITIL® 4 Foundation</span>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section reveal contact">
+    <h3 class="section-title">Get In Touch</h3>
+    <p>Have a network engineering role or opportunity? Let's talk.</p>
+    <div class="contact-info">
+      <a href="mailto:Vivekkatla09@gmail.com">✉️ Vivekkatla09@gmail.com</a>
+      <a href="tel:+12487553656">📞 +1 (248) 755-3656</a>
+      <span>📍 Michigan, USA (Open to Relocate)</span>
+    </div>
+  </section>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Vivek Katla</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
